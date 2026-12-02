@@ -2,5 +2,5 @@
 
 ## 0.1.0
 
-- **Warfare support:** Warfare's sledges and Great Club use ActiveCombat's sledge moveset, and its bastard swords, battlehammers, warpikes, scythes, dual scythes, dual scimitars and Yagluth's blade get weapon classes of their own, with movesets built from Warfare's attack animations. Warfare's animations are offered in every moveset's Animation setting. Warfare's attack speeds no longer override ActiveCombat's attacks, and its Throwing and Scythes skills level like ActiveCombat's weapon skills.
+- **Warfare support:** Warfare's sledges and Great Club use ActiveCombat's sledge moveset, and its bastard swords, battlehammers, warpikes, scythes, dual scythes, dual scimitars and Yagluth's blade get weapon classes of their own, with movesets tuned in play from their own combos and Warfare's attack animations. Warfare's animations are offered in every moveset's Animation setting. Warfare's attack speeds no longer override ActiveCombat's attacks, and its Throwing and Scythes skills level like ActiveCombat's weapon skills.
 - **One module per supported mod**, each used only when that mod is installed and turned on under `[Mods]`. Items or animations a supported mod renames in an update are named in the log.
