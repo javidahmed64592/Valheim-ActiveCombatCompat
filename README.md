@@ -18,7 +18,7 @@ Most of [Warfare](https://thunderstore.io/c/valheim/p/Therzie/Warfare/)'s weapon
 | --------------- | ------- |
 | Sledges and the Great Club | ActiveCombat's sledge moveset |
 | Bastard swords | Their own combo's second and third swings out of a roll and in the air, a spinning counter |
-| Battlehammers | A charging thrust, Warfare's leaping slam in the air, an overhead counter |
+| Battlehammers | The first swing of their own combo out of a sprint, Warfare's leaping slam in the air, an overhead counter |
 | Warpikes | Warfare's own warpike thrusts for every attack |
 | Vampiric scythe | Wide sweeps and a spinning counter |
 | Bloodthirst dual scythes | Warfare's dual axe and dual hammer attacks |

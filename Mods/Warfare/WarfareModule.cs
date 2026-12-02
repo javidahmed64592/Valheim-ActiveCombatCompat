@@ -152,10 +152,11 @@ internal sealed class WarfareModule : CompatModule
                 TestKitPrefab = "BastardBone_TW",
             },
 
-            // Two-handed hammers that swing like greatswords, with a spin as their secondary.
+            // Two-handed hammers that swing like greatswords, with a spin as their secondary. The sprint attack is the
+            // first step of their combo.
             new("Battlehammers")
             {
-                Sprint = new MovesetEntry("battleaxe_secondary") { Damage = 0.6f, Stamina = 1.3f, Stagger = 3f, Force = 2f, Angle = 30f },
+                Sprint = new MovesetEntry("greatsword0") { Damage = 1f, Stamina = 1.2f, Range = 1.1f, Windup = 1.3f, Speed = 1.3f },
                 Roll = new MovesetEntry("greatsword1") { Damage = 0.9f, Stamina = 1.1f, Windup = 1.2f },
                 Jump = new MovesetEntry("JumpSecondaryAttack_TW") { Damage = 1f, Stamina = 1.3f, Type = MovesetAttackType.Area },
                 Counter = new MovesetEntry("OverheadSlashBattleaxe") { Damage = 1.75f, Stamina = 1f, Stagger = 2f, Windup = 1.3f },
