@@ -146,7 +146,7 @@ internal sealed class WarfareModule : CompatModule
             {
                 Sprint = new MovesetEntry("battleaxe_secondary") { Damage = 0.8f, Stamina = 1.2f, Stagger = 2f, Windup = 1.2f, Speed = 1.2f },
                 Roll = new MovesetEntry("battleaxe_attack1") { Damage = 0.9f, Stamina = 1f, Windup = 1.2f },
-                Jump = new MovesetEntry("OverheadSlashBattleaxe") { Damage = 1f, Stamina = 1.2f, Type = MovesetAttackType.Vertical, Windup = 1.3f },
+                Jump = new MovesetEntry("OverheadSlashBattleaxe") { Damage = 1f, Stamina = 1.2f, Type = MovesetAttackType.Vertical },
                 Counter = new MovesetEntry("SpinAttackNonSpear") { Damage = 1.75f, Stamina = 1f, Angle = 360f },
                 TestKitPrefab = "BastardBone_TW",
             },
@@ -156,7 +156,7 @@ internal sealed class WarfareModule : CompatModule
             {
                 Sprint = new MovesetEntry("battleaxe_secondary") { Damage = 0.6f, Stamina = 1.3f, Stagger = 3f, Force = 2f, Angle = 30f },
                 Roll = new MovesetEntry("greatsword1") { Damage = 0.9f, Stamina = 1.1f, Windup = 1.2f },
-                Jump = new MovesetEntry("JumpSecondaryAttack_TW") { Damage = 1f, Stamina = 1.3f, Type = MovesetAttackType.Area, Windup = 1.5f },
+                Jump = new MovesetEntry("JumpSecondaryAttack_TW") { Damage = 1f, Stamina = 1.3f, Type = MovesetAttackType.Area },
                 Counter = new MovesetEntry("OverheadSlashBattleaxe") { Damage = 1.75f, Stamina = 1f, Stagger = 2f, Windup = 1.3f },
                 TestKitPrefab = "BattlehammerIron_TW",
             },
