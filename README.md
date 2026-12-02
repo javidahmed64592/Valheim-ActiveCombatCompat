@@ -17,13 +17,13 @@ Most of [Warfare](https://thunderstore.io/c/valheim/p/Therzie/Warfare/)'s weapon
 | Warfare weapons | Moveset |
 | --------------- | ------- |
 | Sledges and the Great Club | ActiveCombat's sledge moveset |
-| Bastard swords | Their own combo's second and third swings out of a roll and in the air, a spinning counter |
-| Battlehammers | The first swing of their own combo out of a sprint, Warfare's leaping slam in the air, an overhead counter |
+| Bastard swords | Their own combo's swings out of a sprint, roll or jump, and a spinning counter |
+| Battlehammers | Greatsword swings, Warfare's leaping slam in the air, and a spinning counter |
 | Warpikes | Warfare's own warpike thrusts for every attack |
-| Vampiric scythe | Wide sweeps and a spinning counter |
+| Vampiric scythe | Its own combo's sweeps, and a spinning counter |
 | Bloodthirst dual scythes | Warfare's dual axe and dual hammer attacks |
 | Dual scimitars | Warfare's dual sword attacks |
-| Yagluth's blade | Warfare's own blade combo and its overhead slash in the air |
+| Yagluth's blade | Warfare's own blade combo, and a thrust out of a sprint |
 
 Warfare's attack animations are also offered in every moveset's Animation setting, for the game's weapons too.
 

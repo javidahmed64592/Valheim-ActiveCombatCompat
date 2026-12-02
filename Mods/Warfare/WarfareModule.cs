@@ -141,25 +141,25 @@ internal sealed class WarfareModule : CompatModule
     {
         return
         [
-            // Two-handed swords that swing like battleaxes, with a slow charged slash as their secondary. Roll and jump
-            // attacks are the second and third steps of their combo.
+            // Two-handed swords that swing like battleaxes, with a slow charged slash as their secondary. Sprint, roll and
+            // jump attacks are steps of their combo, and the counter is Warfare's spin.
             new("BastardSwords")
             {
-                Sprint = new MovesetEntry("battleaxe_secondary") { Damage = 0.8f, Stamina = 1.2f, Stagger = 2f, Windup = 1.2f, Speed = 1.2f },
-                Roll = new MovesetEntry("battleaxe_attack1") { Damage = 0.9f, Stamina = 1f, Windup = 1.2f },
+                Sprint = new MovesetEntry("battleaxe_attack1") { Damage = 1f, Stamina = 1.2f, Range = 1.1f, Windup = 1.2f, Speed = 1.2f },
+                Roll = new MovesetEntry("battleaxe_attack1") { Damage = 0.9f, Stamina = 1f },
                 Jump = new MovesetEntry("battleaxe_attack2") { Damage = 1f, Stamina = 1.2f },
                 Counter = new MovesetEntry("SpinAttackNonSpear") { Damage = 1.75f, Stamina = 1f, Angle = 360f },
                 TestKitPrefab = "BastardBone_TW",
             },
 
             // Two-handed hammers that swing like greatswords, with a spin as their secondary. The sprint attack is the
-            // first step of their combo.
+            // first step of their combo, and the counter their spin.
             new("Battlehammers")
             {
                 Sprint = new MovesetEntry("greatsword0") { Damage = 1f, Stamina = 1.2f, Range = 1.1f, Windup = 1.3f, Speed = 1.3f },
-                Roll = new MovesetEntry("greatsword1") { Damage = 0.9f, Stamina = 1.1f, Windup = 1.2f },
+                Roll = new MovesetEntry("greatsword1") { Damage = 0.9f, Stamina = 1.1f },
                 Jump = new MovesetEntry("JumpSecondaryAttack_TW") { Damage = 1f, Stamina = 1.3f, Type = MovesetAttackType.Area },
-                Counter = new MovesetEntry("OverheadSlashBattleaxe") { Damage = 1.75f, Stamina = 1f, Stagger = 2f, Windup = 1.3f },
+                Counter = new MovesetEntry("SpinAttackNonSpear") { Damage = 1.75f, Stamina = 1f, Stagger = 2f, Angle = 360f },
                 TestKitPrefab = "BattlehammerIron_TW",
             },
 
@@ -167,29 +167,29 @@ internal sealed class WarfareModule : CompatModule
             new("Warpikes")
             {
                 Sprint = new MovesetEntry("WarpikeMain1") { Damage = 1f, Stamina = 1.2f, Range = 1.2f, Windup = 1.2f },
-                Roll = new MovesetEntry("WarpikeMain0") { Damage = 0.9f, Stamina = 0.9f },
-                Jump = new MovesetEntry("WarpikeMain2") { Damage = 1f, Stamina = 1.1f },
+                Roll = new MovesetEntry("WarpikeMain2") { Damage = 0.9f, Stamina = 0.9f },
+                Jump = new MovesetEntry("WarpikeMain1") { Damage = 1f, Stamina = 1.1f },
                 Counter = new MovesetEntry("WarpikeMain0") { Damage = 1.75f, Stamina = 1f },
                 TestKitPrefab = "WarpikeBone_TW",
             },
 
-            // A two-handed scythe: wide greatsword sweeps, with a spin as its secondary.
+            // A two-handed scythe: greatsword sweeps from its own combo, with the atgeir's spin as its counter.
             new("Scythes")
             {
-                Sprint = new MovesetEntry("greatsword0") { Damage = 1f, Stamina = 1.2f, Range = 1.1f, Windup = 1.3f, Speed = 1.3f },
-                Roll = new MovesetEntry("greatsword1") { Damage = 0.9f, Stamina = 1.1f, Windup = 1.2f },
-                Jump = new MovesetEntry("OverheadSlashBattleaxe") { Damage = 1f, Stamina = 1.2f, Type = MovesetAttackType.Vertical },
-                Counter = new MovesetEntry("atgeir_secondary") { Damage = 1.5f, Stamina = 1f, Windup = 1.5f, Speed = 1.2f },
+                Sprint = new MovesetEntry("greatsword1") { Damage = 1f, Stamina = 1.2f, Range = 1.1f, Windup = 1.3f, Speed = 1.3f },
+                Roll = new MovesetEntry("greatsword1") { Damage = 0.9f, Stamina = 1.1f },
+                Jump = new MovesetEntry("greatsword2") { Damage = 1f, Stamina = 1.2f },
+                Counter = new MovesetEntry("atgeir_secondary") { Damage = 1.5f, Stamina = 1f, Angle = 360f, Windup = 1.5f, Speed = 1.2f },
                 TestKitPrefab = "ScytheVampiric_TW",
             },
 
-            // A scythe in each hand, using Warfare's dual axe attacks; the two-hit ones do half per hit.
+            // A scythe in each hand, using Warfare's dual axe and dual hammer attacks; the two-hit ones do half per hit.
             new("DualScythes")
             {
                 Sprint = new MovesetEntry("DualAxeSecondary_TW") { Damage = 0.5f, Stamina = 1.2f, Windup = 1.3f },
-                Roll = new MovesetEntry("DualAxeMain2") { Damage = 0.9f, Stamina = 1f, Windup = 1.2f },
-                Jump = new MovesetEntry("DualHammerSecondary_TW") { Damage = 0.5f, Stamina = 1.2f },
-                Counter = new MovesetEntry("DualAxeMain0") { Damage = 1.75f, Stamina = 1f },
+                Roll = new MovesetEntry("DualHammerSecondary_TW") { Damage = 0.45f, Stamina = 1f },
+                Jump = new MovesetEntry("DualAxeMain2") { Damage = 1f, Stamina = 1.2f },
+                Counter = new MovesetEntry("DualAxeSecondary_TW") { Damage = 0.875f, Stamina = 1f },
                 TestKitPrefab = "DualScytheBloodthirst_TW",
             },
 
@@ -197,19 +197,19 @@ internal sealed class WarfareModule : CompatModule
             new("DualSwords")
             {
                 Sprint = new MovesetEntry("DualSwordsMain2") { Damage = 1f, Stamina = 1.1f, Range = 1.2f, Windup = 1.2f },
-                Roll = new MovesetEntry("DualSwordsMain0") { Damage = 0.9f, Stamina = 1f, Windup = 1.2f, Speed = 1.2f },
+                Roll = new MovesetEntry("DualSwordsMain0") { Damage = 0.9f, Stamina = 1f, Speed = 1.2f },
                 Jump = new MovesetEntry("DualSwordsSecondary_TW") { Damage = 0.5f, Stamina = 1.2f, Type = MovesetAttackType.Vertical },
                 Counter = new MovesetEntry("DualSwordsMain1") { Damage = 1.75f, Stamina = 1f },
                 TestKitPrefab = "DualSwordScimitar_TW",
             },
 
-            // Yagluth's blade, with Warfare's own three-step combo.
+            // Yagluth's blade, with Warfare's own three-step combo and a battleaxe thrust out of a sprint.
             new("Greatblades")
             {
-                Sprint = new MovesetEntry("DualBladeMain2") { Damage = 1f, Stamina = 1.2f, Range = 1.1f, Windup = 1.2f },
-                Roll = new MovesetEntry("DualBladeMain1") { Damage = 0.9f, Stamina = 1.1f, Windup = 1.2f },
-                Jump = new MovesetEntry("OverheadSlashBattleaxe") { Damage = 1f, Stamina = 1.2f, Type = MovesetAttackType.Vertical },
-                Counter = new MovesetEntry("DualBladeMain0") { Damage = 1.75f, Stamina = 1f },
+                Sprint = new MovesetEntry("battleaxe_secondary") { Damage = 1f, Stamina = 1.2f, Range = 1.1f, Windup = 1.2f },
+                Roll = new MovesetEntry("DualBladeMain1") { Damage = 0.9f, Stamina = 1.1f },
+                Jump = new MovesetEntry("DualBladeMain2") { Damage = 1f, Stamina = 1.2f },
+                Counter = new MovesetEntry("DualBladeMain1") { Damage = 1.75f, Stamina = 1f },
                 TestKitPrefab = "BladeYagluth_TW",
             },
         ];
