@@ -141,12 +141,13 @@ internal sealed class WarfareModule : CompatModule
     {
         return
         [
-            // Two-handed swords that swing like battleaxes, with a slow charged slash as their secondary.
+            // Two-handed swords that swing like battleaxes, with a slow charged slash as their secondary. Roll and jump
+            // attacks are the second and third steps of their combo.
             new("BastardSwords")
             {
                 Sprint = new MovesetEntry("battleaxe_secondary") { Damage = 0.8f, Stamina = 1.2f, Stagger = 2f, Windup = 1.2f, Speed = 1.2f },
                 Roll = new MovesetEntry("battleaxe_attack1") { Damage = 0.9f, Stamina = 1f, Windup = 1.2f },
-                Jump = new MovesetEntry("OverheadSlashBattleaxe") { Damage = 1f, Stamina = 1.2f, Type = MovesetAttackType.Vertical },
+                Jump = new MovesetEntry("battleaxe_attack2") { Damage = 1f, Stamina = 1.2f },
                 Counter = new MovesetEntry("SpinAttackNonSpear") { Damage = 1.75f, Stamina = 1f, Angle = 360f },
                 TestKitPrefab = "BastardBone_TW",
             },
