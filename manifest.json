@@ -1,7 +1,7 @@
 {
   "name": "ActiveCombatCompat",
   "description": "Makes ActiveCombat's movesets and dual wielding work with weapons from other mods, starting with Therzie's Warfare: its weapons get classes, attacks and animations of their own.",
-  "version_number": "0.1.0",
+  "version_number": "0.2.0",
   "dependencies": [
     "denikson-BepInExPack_Valheim-5.4.2360",
     "ValheimModding-Jotunn-2.30.3",
