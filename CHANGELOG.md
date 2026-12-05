@@ -3,6 +3,8 @@
 ## Unreleased
 
 - **Dual-wield warpikes:** Warfare's warpikes fight in ActiveCombat 0.7.0's spear stances: paired with a spear or another warpike, with a sword, axe, mace or knife in either hand, or alone in the off-hand. Stance attacks that play the weapon's own combo play the warpike's thrusts. Needs ActiveCombat 0.7.0.
+- A warpike's jump attack is the first step of its combo.
+- **Existing configs update themselves:** a setting still at its old default moves to the new one when the game starts; one you changed stays as you set it.
 
 ## 0.1.0
 

@@ -171,7 +171,7 @@ internal sealed class WarfareModule : CompatModule
                 DualWieldAs = "Spears",
                 Sprint = new MovesetEntry("WarpikeMain1") { Damage = 1f, Stamina = 1.2f, Range = 1.2f, Windup = 1.2f },
                 Roll = new MovesetEntry("WarpikeMain2") { Damage = 0.9f, Stamina = 0.9f },
-                Jump = new MovesetEntry("WarpikeMain1") { Damage = 1f, Stamina = 1.1f },
+                Jump = new MovesetEntry("WarpikeMain0") { Damage = 1f, Stamina = 1.1f },
                 Counter = new MovesetEntry("WarpikeMain0") { Damage = 1.75f, Stamina = 1f },
                 TestKitPrefab = "WarpikeBone_TW",
             },
