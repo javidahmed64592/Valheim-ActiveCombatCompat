@@ -104,6 +104,7 @@ internal sealed class WarfareModule : CompatModule
         }
 
         WarfareAttackSpeed.Patch(harmony);
+        WarfareAnimationHosts.Patch(harmony);
     }
 
     /// <summary>
