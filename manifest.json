@@ -5,7 +5,7 @@
   "dependencies": [
     "denikson-BepInExPack_Valheim-5.4.2360",
     "ValheimModding-Jotunn-2.30.3",
-    "Aestelwen-ActiveCombat-0.6.1"
+    "Aestelwen-ActiveCombat-0.7.0"
   ],
   "website_url": "https://github.com/javidahmed64592/Valheim-ActiveCombatCompat"
 }

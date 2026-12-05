@@ -12,18 +12,20 @@ Makes ActiveCombat's movesets and dual wielding work with weapons from other mod
 
 ### Warfare
 
-Most of [Warfare](https://thunderstore.io/c/valheim/p/Therzie/Warfare/)'s weapons already work with ActiveCombat: its swords, axes, maces, knives, claymores, battleaxes, fists, dual knives, atgeirs and lances. One-handed swords, axes, maces and knives can be dual wielded like the game's. This mod adds the rest:
+Most of [Warfare](https://thunderstore.io/c/valheim/p/Therzie/Warfare/)'s weapons already work with ActiveCombat: its swords, axes, maces, knives, claymores, battleaxes, fists, dual knives, atgeirs and lances. One-handed swords, axes, maces, knives and spears can be dual wielded like the game's. This mod adds the rest:
 
 | Warfare weapons | Moveset |
 | --------------- | ------- |
 | Sledges and the Great Club | ActiveCombat's sledge moveset |
 | Bastard swords | Their own combo's swings out of a sprint, roll or jump, and a spinning counter |
 | Battlehammers | Greatsword swings, Warfare's leaping slam in the air, and a spinning counter |
-| Warpikes | Warfare's own warpike thrusts for every attack |
+| Warpikes | Warfare's own warpike thrusts for every attack, and dual wielded as spears |
 | Vampiric scythe | Its own combo's sweeps, and a spinning counter |
 | Bloodthirst dual scythes | Warfare's dual axe and dual hammer attacks |
 | Dual scimitars | Warfare's dual sword attacks |
 | Yagluth's blade | Warfare's own blade combo, and a thrust out of a sprint |
+
+Warpikes fight in ActiveCombat's spear stances: paired with a spear or another warpike, with a sword, axe, mace or knife in either hand, or alone in the off-hand. Stance attacks that play the weapon's own combo play the warpike's thrusts, mirrored from the left hand.
 
 Warfare's attack animations are also offered in every moveset's Animation setting, for the game's weapons too.
 
@@ -41,7 +43,7 @@ ActiveCombat's `activecombat_testkit` command also gives one weapon of each adde
 
 ## Compatibility
 
-- Needs ActiveCombat 0.6.1 or later. Every player and the server need this mod, as they do ActiveCombat.
+- Needs ActiveCombat 0.7.0 or later. Every player and the server need this mod, as they do ActiveCombat.
 - The movesets were tuned in play, using steps of each weapon's own combo where they fit. Every attack's animation, damage and stamina can still be changed in the config.
 - This mod has not been tested with a gamepad, only with keyboard and mouse.
 

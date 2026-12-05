@@ -22,7 +22,7 @@ namespace ActiveCombatCompat;
 /// </remarks>
 [BepInPlugin(PluginGUID, PluginName, PluginVersion)]
 [BepInDependency(Jotunn.Main.ModGuid)]
-[BepInDependency(ActiveCombatPlugin.PluginGUID)]
+[BepInDependency(ActiveCombatPlugin.PluginGUID, "0.7.0")]
 [BepInDependency(WarfareModule.Guid, BepInDependency.DependencyFlags.SoftDependency)]
 [NetworkCompatibility(CompatibilityLevel.EveryoneMustHaveMod, VersionStrictness.Minor)]
 public class ActiveCombatCompatPlugin : BaseUnityPlugin

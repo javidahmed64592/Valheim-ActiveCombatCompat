@@ -163,9 +163,12 @@ internal sealed class WarfareModule : CompatModule
                 TestKitPrefab = "BattlehammerIron_TW",
             },
 
-            // One-handed polearms with their own three-step combo; main-hand only, like spears.
+            // One-handed polearms with their own three-step combo. Dual wielded as spears, so they pair with a spear,
+            // another warpike or a blade, and fight alone in the off-hand; stance steps that play the weapon's own
+            // combo play the warpike's.
             new("Warpikes")
             {
+                DualWieldAs = "Spears",
                 Sprint = new MovesetEntry("WarpikeMain1") { Damage = 1f, Stamina = 1.2f, Range = 1.2f, Windup = 1.2f },
                 Roll = new MovesetEntry("WarpikeMain2") { Damage = 0.9f, Stamina = 0.9f },
                 Jump = new MovesetEntry("WarpikeMain1") { Damage = 1f, Stamina = 1.1f },
