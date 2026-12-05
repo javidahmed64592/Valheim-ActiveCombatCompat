@@ -1,3 +1,5 @@
+using System.Collections;
+
 using ActiveCombat;
 
 using ActiveCombatCompat.Core;
@@ -22,7 +24,7 @@ namespace ActiveCombatCompat;
 /// </remarks>
 [BepInPlugin(PluginGUID, PluginName, PluginVersion)]
 [BepInDependency(Jotunn.Main.ModGuid)]
-[BepInDependency(ActiveCombatPlugin.PluginGUID)]
+[BepInDependency(ActiveCombatPlugin.PluginGUID, "0.7.0")]
 [BepInDependency(WarfareModule.Guid, BepInDependency.DependencyFlags.SoftDependency)]
 [NetworkCompatibility(CompatibilityLevel.EveryoneMustHaveMod, VersionStrictness.Minor)]
 public class ActiveCombatCompatPlugin : BaseUnityPlugin
@@ -38,8 +40,19 @@ public class ActiveCombatCompatPlugin : BaseUnityPlugin
     private void Awake()
     {
         Log = Logger;
+        ConfigMigration.ReadSavedDefaults(Config);
         _harmony = new Harmony(PluginGUID);
         CompatModules.Load(Config, _harmony);
+    }
+
+    /// <summary>
+    /// A frame after every plugin's Start, when ActiveCombat has bound the added weapon classes' settings: moves those
+    /// still at an old default to the new one.
+    /// </summary>
+    private IEnumerator Start()
+    {
+        yield return null;
+        ConfigMigration.MoveOldDefaults(Config);
     }
 
     private void OnDestroy()
