@@ -31,7 +31,7 @@ public class ActiveCombatCompatPlugin : BaseUnityPlugin
 {
     public const string PluginGUID = "javidahmed64592.activecombatcompat";
     public const string PluginName = "Active Combat Compat";
-    public const string PluginVersion = "0.1.0";
+    public const string PluginVersion = "0.2.0";
 
     internal static ManualLogSource Log { get; private set; }
 
