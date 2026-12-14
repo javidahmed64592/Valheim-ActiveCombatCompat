@@ -47,16 +47,18 @@ public class ActiveCombatCompatPlugin : BaseUnityPlugin
 
     /// <summary>
     /// A frame after every plugin's Start, when ActiveCombat has bound the added weapon classes' settings: moves those
-    /// still at an old default to the new one.
+    /// still at an old default to the new one, then watches the config file.
     /// </summary>
     private IEnumerator Start()
     {
         yield return null;
         ConfigMigration.MoveOldDefaults(Config);
+        ConfigReload.Watch(this, Logger);
     }
 
     private void OnDestroy()
     {
+        ConfigReload.Stop();
         _harmony?.UnpatchSelf();
     }
 }

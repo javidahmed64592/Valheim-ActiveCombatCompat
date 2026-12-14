@@ -28,6 +28,7 @@ internal static class CompatModules
         {
             ConfigEntry<bool> enabled = config.Bind("Mods", module.Name, true,
                 $"Makes ActiveCombat work with {module.Name}'s weapons when {module.Name} is installed. Takes effect after a restart.");
+            ConfigReload.NeedsRestart(enabled);
             if (!Chainloader.PluginInfos.TryGetValue(module.ModGuid, out BepInEx.PluginInfo info))
             {
                 ActiveCombatCompatPlugin.Log.LogInfo($"{module.Name} isn't installed, so its support is skipped.");

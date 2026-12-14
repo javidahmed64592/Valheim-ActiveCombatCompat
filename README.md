@@ -35,11 +35,12 @@ Warfare speeds up some of its weapons' attacks. That still applies to their own 
 
 Settings are in `BepInEx/config/javidahmed64592.activecombatcompat.cfg`.
 Settings marked "(Synced with server)" use the server's values when the server has the mod installed.
+Changes saved to the file apply straight away, in game or on a server, apart from `[Mods]`; a server sends its synced settings to every player.
 
 - `[Mods]` turns each supported mod's support on or off. A change takes effect after a restart.
 - Each added weapon class has a section per attack, such as `[Moveset.Warpikes.Sprint]`, with the same settings as ActiveCombat's own movesets.
 
-ActiveCombat's `activecombat_testkit` command also gives one weapon of each added class, and `activecombat_reload` reloads this config too.
+ActiveCombat's `activecombat_testkit` command also gives one weapon of each added class.
 
 ## Compatibility
 
