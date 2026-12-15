@@ -1,8 +1,9 @@
 # Changelog
 
-## Unreleased
+## 0.3.0
 
 - **Settings apply live:** saving the config file applies the moveset changes straight away, in game or on a server, without a restart or a command. On a server, synced settings reach every player. `[Mods]` still takes effect after a restart, and the log says so when you change it.
+- Needs ActiveCombat 0.9.0.
 
 ## 0.2.0
 

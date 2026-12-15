@@ -24,14 +24,14 @@ namespace ActiveCombatCompat;
 /// </remarks>
 [BepInPlugin(PluginGUID, PluginName, PluginVersion)]
 [BepInDependency(Jotunn.Main.ModGuid)]
-[BepInDependency(ActiveCombatPlugin.PluginGUID, "0.7.0")]
+[BepInDependency(ActiveCombatPlugin.PluginGUID, "0.9.0")]
 [BepInDependency(WarfareModule.Guid, BepInDependency.DependencyFlags.SoftDependency)]
 [NetworkCompatibility(CompatibilityLevel.EveryoneMustHaveMod, VersionStrictness.Minor)]
 public class ActiveCombatCompatPlugin : BaseUnityPlugin
 {
     public const string PluginGUID = "javidahmed64592.activecombatcompat";
     public const string PluginName = "Active Combat Compat";
-    public const string PluginVersion = "0.2.0";
+    public const string PluginVersion = "0.3.0";
 
     internal static ManualLogSource Log { get; private set; }
 
