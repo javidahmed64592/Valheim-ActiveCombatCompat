@@ -44,7 +44,7 @@ ActiveCombat's `activecombat_testkit` command also gives one weapon of each adde
 
 ## Compatibility
 
-- Needs ActiveCombat 0.7.0 or later. Every player and the server need this mod, as they do ActiveCombat.
+- Needs ActiveCombat 0.9.0 or later. Every player and the server need this mod, as they do ActiveCombat.
 - The movesets were tuned in play, using steps of each weapon's own combo where they fit. Every attack's animation, damage and stamina can still be changed in the config.
 - This mod has not been tested with a gamepad, only with keyboard and mouse.
 
